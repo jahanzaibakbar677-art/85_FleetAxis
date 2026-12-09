@@ -1,0 +1,7 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    
+    "paths": { "react": ["./typings-offline/react.d.ts"], "react/jsx-runtime": ["./typings-offline/jsx-runtime.d.ts"], "react-dom/client": ["./typings-offline/react-dom-client.d.ts"] }
+  }
+}

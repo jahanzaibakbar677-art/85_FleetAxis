@@ -1,0 +1,5 @@
+# Runtime. Version ranges are untested together: nothing was installed in the build environment.
+Django>=5.1,<5.3
+djangorestframework>=3.15,<4
+psycopg[binary]>=3.2,<4
+PyJWT>=2.8,<3

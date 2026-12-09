@@ -1,0 +1,26 @@
+{
+  "name": "fleetaxis-frontend",
+  "private": true,
+  "version": "0.2.0",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "build:mock": "node scripts/build.mjs mock",
+    "build:http": "node scripts/build.mjs http",
+    "serve": "node scripts/serve.mjs dist 5173",
+    "serve:mock": "node scripts/serve.mjs dist-mock 5174",
+    "typecheck": "tsc -p tsconfig.json",
+    "typecheck:offline": "tsc -p tsconfig.offline.json",
+    "test": "tsx --test tests/*.test.ts"
+  },
+  "dependencies": { "react": "^19.2.0", "react-dom": "^19.2.0" },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "esbuild": ">=0.25.0",
+    "tsx": "^4.20.0",
+    "typescript": "^6.0.0"
+  }
+}
